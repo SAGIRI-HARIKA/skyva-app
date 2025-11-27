@@ -1,0 +1,163 @@
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom, #ffffff, #f3f7fb);
+  font-family: Arial, sans-serif;
+}
+
+.signup-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* --------- HEADER / LOGO --------- */
+.signup-header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.signup-header h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #0078d7;   /* Skyva blue (same as navbar) */
+  margin-bottom: 0.3rem;
+}
+
+.signup-header .logo-icon {
+  font-size: 1.8rem;
+  margin-right: 6px;
+}
+
+.signup-header p {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* --------- FORM INPUTS --------- */
+.signup-form label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.signup-form input:focus {
+  border-color: #0078d7;
+}
+
+/* --------- CHECKBOX FIX --------- */
+.signup-form .checkbox-group {
+  display: flex;
+  align-items: center;   /* ✅ was flex-start, now centered */
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.signup-form .checkbox-group input[type="checkbox"] {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.signup-form .checkbox-group p {
+  margin: 0;
+}
+
+.signup-form .checkbox-group a {
+  color: #0078d7;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-form .checkbox-group a:hover {
+  text-decoration: underline;
+}
+
+/* --------- BUTTON --------- */
+.signup-form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #0078d7; /* Skyva blue */
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.signup-form button:hover {
+  background: #005fa3;
+}
+
+/* --------- FOOTER --------- */
+.signup-footer {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.signup-footer a {
+  color: #0078d7;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-footer a:hover {
+  text-decoration: underline;
+}
+.link-button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: #0078d7;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+.link-button:hover {
+  text-decoration: underline;
+}
+.role-select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.role-select:focus {
+  border-color: #0078d7;
+}

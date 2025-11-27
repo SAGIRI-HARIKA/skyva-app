@@ -1,38 +1,135 @@
-.App {
+/* General */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #dbeafe, #ede9fe);
+  color: #333;
+}
+
+.container {
+  padding: 20px;
+}
+
+.page {
   text-align: center;
+  margin-top: 50px;
+  font-size: 1.2rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.highlight {
+  font-weight: bold;
+  color: #4f46e5;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Navbar */
+.navbar {
+  background: white;
+  padding: 1rem 2rem;
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #4f46e5;
+}
+
+/* Home (Weather Page) */
+.home {
+  margin-top: 20px;
+}
+/* Search Bar */
+.search-container {
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  margin: 30px auto;
+  gap: 10px;
 }
 
-.App-link {
-  color: #61dafb;
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid #e0e0e0;   /* lighter border */
+  border-radius: 10px;         /* softer corners */
+  height: 48px;
+  box-sizing: border-box;
+  padding: 0 14px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);  /* soft shadow */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.search-box:hover {
+  border-color: #0078d7;
+  box-shadow: 0 4px 10px rgba(0, 120, 215, 0.15);
 }
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background: transparent;
+  color: #333;
+}
+
+.search-box input::placeholder {
+  color: #999;   /* lighter placeholder text */
+}
+
+.location-icon {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  background: url('https://cdn-icons-png.flaticon.com/512/684/684908.png') no-repeat center;
+  background-size: contain;
+  opacity: 0.7;
+}
+
+/* Square rounded button */
+.search-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  background: #5aa9e6;  /* lighter blue */
+  border: none;
+  border-radius: 10px;  /* rounded square instead of circle */
+  cursor: pointer;
+  background-image: url('https://cdn-icons-png.flaticon.com/512/622/622669.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px;
+  transition: background 0.3s ease;
+}
+
+.search-btn:hover {
+  background: #4a90d9;
+}
+
